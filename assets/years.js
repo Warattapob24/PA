@@ -3,7 +3,9 @@
 const PA_YEARS = [
   { year: 2570, file: 'index.html' },
   { year: 2569, file: '2569.html' },
-  { year: 2568, file: '2568.html' }
+  { year: 2568, file: '2568.html' },
+  { year: 2567, file: '2567.html' },
+  { year: 2566, file: '2566.html' }
 ];
 (() => {
   const box = document.querySelector('.year-switch');
